@@ -1,4 +1,4 @@
 This project was developed by Stephen Thomas, Harry Sanderson, and Amarjeetsingh Sardar as a fulfillment of Project 1 for Revature.
 
-[Retrospective](https://github.com/EX-Salesforce-Training/project-1-team-bulls/wiki/Retrospective)
-[Find and Edit Account Tab](https://github.com/EX-Salesforce-Training/project-1-team-bulls/wiki/Find-and-Edit-Account-Page)
+* [Retrospective](https://github.com/EX-Salesforce-Training/project-1-team-bulls/wiki/Retrospective)
+* [Find and Edit Account Tab](https://github.com/EX-Salesforce-Training/project-1-team-bulls/wiki/Find-and-Edit-Account-Page)
