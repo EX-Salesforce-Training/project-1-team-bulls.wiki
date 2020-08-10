@@ -1,0 +1,1 @@
+This project was developed by Stephen Thomas, Harry Sanderson, and Amarjeetsingh Sardar as a fulfillment of Project 1 for Revature.
