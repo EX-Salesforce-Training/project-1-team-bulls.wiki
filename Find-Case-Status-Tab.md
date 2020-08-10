@@ -2,7 +2,7 @@
 This tab allows a user to type in their Case ID in order to display information about the case such as its status. If you are to search a Case that does not exist, you will not be able to find your Case and will be presented with a friendly error.
 
 # Developer Guide
-This tab utilizes a screen flow built using the out-of-the-box tools that Salesforce offers.
+This tab is a Visual Force page that utilizes a screen flow built using the out-of-the-box tools that Salesforce offers.
 
 1. Allows the user to search for their Case.
 2. Checks to see if the Case exists.
