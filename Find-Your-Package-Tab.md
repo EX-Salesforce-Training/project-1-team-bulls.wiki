@@ -3,7 +3,7 @@ This tab allows a user to type in their packages tracking ID in order to display
 
 
 # Developer Guide
-This tab utilizes a screen flow built using the out-of-the-box tools that Salesforce offers.
+This tab is a Visual Force page that utilizes a screen flow built using the out-of-the-box tools that Salesforce offers.
 
 1. Allows the user to search for their package.
 2. Checks to see if the package exists
